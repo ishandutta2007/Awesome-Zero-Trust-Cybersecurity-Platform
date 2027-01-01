@@ -1,6 +1,6 @@
 # Awesome-Zero-Trust-Cybersecurity-Platform
 
-# Top Zero Trust Cybersecurity Platform Ecosystem
+## Top Zero Trust Cybersecurity Platform Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on SASE Convergence, Identity-Centric Security & Self-Hosted Zero Trust Platforms*  

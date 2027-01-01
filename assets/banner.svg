@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Awesome Zero Trust Cybersecurity Platform Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1c"/>
+      <stop offset="50%" stop-color="#111b33"/>
+      <stop offset="100%" stop-color="#091526"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.6"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Glows -->
+  <circle cx="240" cy="110" r="180" fill="url(#glow1)">
+    <animate attributeName="cx" values="240;280;240" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;140;110" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="960" cy="210" r="200" fill="url(#glow2)">
+    <animate attributeName="cx" values="960;910;960" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="210;180;210" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Zero Trust Network Flow Lines (Background) -->
+  <g stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.3" fill="none">
+    <path d="M 60 250 Q 260 190 480 240 T 920 220 T 1140 260" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 80 70 Q 320 110 600 60 T 1120 80" stroke="#818cf8" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="64" dur="5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Floating Zero Trust Pills (Background) -->
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600">
+    <g transform="translate(880, 48)">
+      <rect width="120" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="60" y="18" fill="#7dd3fc" text-anchor="middle">SASE &amp; SSE</text>
+      <animateTransform attributeName="transform" type="translate" values="880,48; 880,40; 880,48" dur="4.5s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(1020, 95)">
+      <rect width="110" height="28" rx="14" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="55" y="18" fill="#a5b4fc" text-anchor="middle">ZTNA</text>
+      <animateTransform attributeName="transform" type="translate" values="1020,95; 1020,103; 1020,95" dur="5.2s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(860, 240)">
+      <rect width="150" height="28" rx="14" fill="#0f172a" stroke="#c084fc" stroke-opacity="0.5"/>
+      <text x="75" y="18" fill="#d8b4fe" text-anchor="middle">Identity-First</text>
+      <animateTransform attributeName="transform" type="translate" values="860,240; 860,232; 860,240" dur="4.8s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(80, 235)">
+      <rect width="145" height="28" rx="14" fill="#0f172a" stroke="#34d399" stroke-opacity="0.5"/>
+      <text x="72" y="18" fill="#6ee7b7" text-anchor="middle">Open-Source</text>
+      <animateTransform attributeName="transform" type="translate" values="80,235; 80,227; 80,235" dur="5.5s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Higher Paint Order) -->
+  <g transform="translate(80, 120)">
+    <rect x="0" y="-42" width="4" height="128" rx="2" fill="url(#accentGrad)"/>
+    <text x="24" y="-6" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Zero Trust
+    </text>
+    <text x="24" y="38" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="700" fill="url(#accentGrad)" letter-spacing="-0.3">
+      Cybersecurity Platforms
+    </text>
+    <text x="24" y="76" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="400" fill="#94a3b8">
+      Curated SaaS &amp; Open-Source Ecosystem for SASE, ZTNA, Identity &amp; Self-Hosted Security
+    </text>
+  </g>
+</svg>
